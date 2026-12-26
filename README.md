@@ -9,10 +9,14 @@ Two independent Android TV and Google TV apps. Install either one or both. Each 
 
 ## Install from USB
 
+**[Download the USB starter ZIP with both apps](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/usb/Nutflix-USB.zip)**
+
+The starter ZIP contains version 1.0.0 of each app so you can test the first online update. You can also download the same starter APKs separately for [Nutflix TV](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/usb/Nutflix-TV.apk) and [Nutflix Movy](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/usb/Nutflix-Movy.apk). For a fresh install with the latest version, use the links in the table above.
+
 1. Use Android TV or Google TV running Android 6 or later. Update Android System WebView if available. Internet access is needed for the catalogues and updates.
 2. Copy the APK files to a USB drive. If using the USB ZIP, extract it first.
 3. Open an APK in the TV file manager, allow installation from that file manager if prompted, then choose **Install**. Repeat for the other app.
-4. Look for the green **TV** and coral **Movy** icons. The APKs linked above are the latest builds.
+4. Look for the green **TV** and coral **Movy** icons.
 
 ## Update on the TV
 
