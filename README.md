@@ -1,21 +1,24 @@
 # Nutflix for Android TV
 
-Two independent Android TV and Google TV apps. Install either one or both. Each has its own update channel and local data. You can leave the original Nutflix installed. Its watch history and list stay in the original app.
+Three independent Android TV and Google TV apps. Install any or all of them. Each has its own update channel and local data. You can leave the original Nutflix installed. Its watch history and list stay in the original app.
 
 | App | Download | What it does | Check for updates |
 | --- | --- | --- | --- |
 | **Nutflix TV** | [Download APK](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/classic/Nutflix-TV.apk) · [SHA-256](classic/Nutflix-TV.apk.sha256) | FramexTV catalogue, search, watchlist and playback | Open **Settings** at the top right or press **Menu**, then choose **Check for updates**. In 1.0.0 the button shows **N**. |
 | **Nutflix Movy** | [Download APK](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/movy/Nutflix-Movy.apk) · [SHA-256](movy/Nutflix-Movy.apk.sha256) | Movy catalogue, search and saved titles | Hold **OK**, select **Updates** and press **OK**. In versions 1.0.0–1.0.2, select **Check for updates** below the three preview titles. |
+| **Nutflix Beam** | [Download APK](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/beam/Nutflix-Beam.apk) · [SHA-256](beam/Nutflix-Beam.apk.sha256) | Cinemeta catalogue, search and saved titles with the Beamcube player | Select **Updates** in the top row and press **OK**. |
 
 ## Install from USB
 
-**[Download the USB starter ZIP with both apps](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/usb/Nutflix-USB.zip)**
+**[Download the USB starter ZIP with Nutflix TV and Nutflix Movy](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/usb/Nutflix-USB.zip)**
 
-The starter ZIP contains version 1.0.0 of each app so you can test the first online update. You can also download the same starter APKs separately for [Nutflix TV](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/usb/Nutflix-TV.apk) and [Nutflix Movy](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/usb/Nutflix-Movy.apk). For a fresh install with the latest version, use the links in the table above.
+Nutflix Beam has its own [USB ZIP](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/usb/Nutflix-Beam-USB.zip) with instructions for the remote.
+
+The starter ZIP contains version 1.0.0 of Nutflix TV and Nutflix Movy so you can test the first online update. You can also download the same starter APKs separately for [Nutflix TV](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/usb/Nutflix-TV.apk) and [Nutflix Movy](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/usb/Nutflix-Movy.apk). For a fresh install with the latest version, use the links in the table above.
 
 1. Use Android TV or Google TV running Android 6 or later. Update Android System WebView if available. Internet access is needed for the catalogues and updates.
 2. Copy the APK files to a USB drive. If using the USB ZIP, extract it first.
-3. Open an APK in the TV file manager, allow installation from that file manager if prompted, then choose **Install**. Repeat for the other app.
+3. Open an APK in the TV file manager, allow installation from that file manager if prompted, then choose **Install**. Repeat for each app you want.
 4. Look for the green **TV** and coral **Movy** icons.
 
 ## Update on the TV
@@ -47,6 +50,7 @@ Playback varies by title, provider, network and WebView version. An HTTP 403 mea
 
 - Nutflix TV uses [the classic feed](classic/update.json) and package `tv.nutflix.classic`.
 - Nutflix Movy uses [the Movy feed](movy/update.json) and package `tv.nutflix.movy`.
+- Nutflix Beam uses [the Beam feed](beam/update.json) and package `tv.nutflix.beam`.
 - Movy 1.0.4 removes “Skip to content” from the TV app so it cannot cover Search or take keyboard focus.
 - Movy 1.0.3 starts in Browse and replaces the floating controls with a fixed top row.
 - Movy 1.0.2 adds remote navigation, selection highlighting and an optional pointer to Browse.
