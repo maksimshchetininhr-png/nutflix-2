@@ -26,7 +26,15 @@ The updater checks the package ID, newer version code, file size, SHA-256 digest
 
 ## Movy compatibility
 
-Choose a test title to check whether video advances for ten seconds. Press **OK** to play or pause, **Left / Right** to seek and **Back** to return to the launcher. **Browse Movy** opens the website and some controls may require a mouse. The launcher does not request a Febbox token.
+Choose a test title to check whether video advances for ten seconds. Press **OK** to play or pause, **Left / Right** to seek and **Back** to return to the launcher.
+
+**Browse Movy** in 1.0.2 opens the catalogue grid. Update from the Movy launcher first if you installed the USB starter.
+
+- Use the arrows to move the white outline and **OK** to open a title. On the title page press **OK** for Play, or move down to seasons and episodes.
+- Press **Back** to close the player or go back a page. On the grid, move up to reach filters and navigation.
+- For a control that is hard to reach, press **Menu** while browsing. Move the red pointer with the arrows and press **OK** to tap. Press **Menu** again or **Back** to leave pointer mode.
+
+The remote controls work without a Febbox token. Treat any session token as a private credential.
 
 Playback varies by title, provider, network and WebView version. An HTTP 403 means the provider refused the request. A working update check does not establish that a video server is available.
 
@@ -34,4 +42,5 @@ Playback varies by title, provider, network and WebView version. An HTTP 403 mea
 
 - Nutflix TV uses [the classic feed](classic/update.json) and package `tv.nutflix.classic`.
 - Nutflix Movy uses [the Movy feed](movy/update.json) and package `tv.nutflix.movy`.
+- Movy 1.0.2 adds remote navigation, selection highlighting and an optional pointer to Browse.
 - Version 1.0.1 adds a gear to the TV Settings button and a Menu shortcut for Movy updates.
