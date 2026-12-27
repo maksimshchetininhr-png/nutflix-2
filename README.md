@@ -51,6 +51,7 @@ Playback varies by title, provider, network and WebView version. An HTTP 403 mea
 - Nutflix TV uses [the classic feed](classic/update.json) and package `tv.nutflix.classic`.
 - Nutflix Movy uses [the Movy feed](movy/update.json) and package `tv.nutflix.movy`.
 - Nutflix Beam uses [the Beam feed](beam/update.json) and package `tv.nutflix.beam`.
+- Beam 1.0.1 opens the player menus from the remote. During playback press **Up** for subtitles or **Down** for quality and controls.
 - Movy 1.0.5 adds an on-screen search keyboard, selects the first result and opens subtitles and player controls from the remote.
 - Movy 1.0.4 removes “Skip to content” from the TV app so it cannot cover Search or take keyboard focus.
 - Movy 1.0.3 starts in Browse and replaces the floating controls with a fixed top row.
