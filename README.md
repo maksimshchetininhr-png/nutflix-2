@@ -5,7 +5,7 @@ Two independent Android TV and Google TV apps. Install either one or both. Each 
 | App | Download | What it does | Check for updates |
 | --- | --- | --- | --- |
 | **Nutflix TV** | [Download APK](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/classic/Nutflix-TV.apk) · [SHA-256](classic/Nutflix-TV.apk.sha256) | FramexTV catalogue, search, watchlist and playback | Open **Settings** at the top right or press **Menu**, then choose **Check for updates**. In 1.0.0 the button shows **N**. |
-| **Nutflix Movy** | [Download APK](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/movy/Nutflix-Movy.apk) · [SHA-256](movy/Nutflix-Movy.apk.sha256) | Experimental Movy website player with three test titles and a browser | Choose **Check for updates** on the home screen. From 1.0.1 you can also press **Menu** there. |
+| **Nutflix Movy** | [Download APK](https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/main/movy/Nutflix-Movy.apk) · [SHA-256](movy/Nutflix-Movy.apk.sha256) | Movy catalogue, search and saved titles | Hold **OK**, select **Updates** and press **OK**. In versions 1.0.0–1.0.2, select **Check for updates** below the three preview titles. |
 
 ## Install from USB
 
@@ -24,15 +24,20 @@ Open the update control in the app you want to update. Choose **Download update*
 
 The updater checks the package ID, newer version code, file size, SHA-256 digest and signing certificate. Each feed points to an APK at a specific Git commit. The installed version is shown when there is no newer build.
 
-## Movy compatibility
+## Nutflix Movy remote controls
 
-Choose a test title to check whether video advances for ten seconds. Press **OK** to play or pause, **Left / Right** to seek and **Back** to return to the launcher.
+Version 1.0.3 opens directly in **Browse**. The tabs have their own row above the catalogue and hide during playback. A coral line marks the current section. A white highlight shows what **OK** will open.
 
-**Browse Movy** in 1.0.2 opens the catalogue grid. Update from the Movy launcher first if you installed the USB starter.
-
-- Use the arrows to move the white outline and **OK** to open a title. On the title page press **OK** for Play, or move down to seasons and episodes.
-- Press **Back** to close the player or go back a page. On the grid, move up to reach filters and navigation.
-- For a control that is hard to reach, press **Menu** while browsing. Move the red pointer with the arrows and press **OK** to tap. Press **Menu** again or **Back** to leave pointer mode.
+| Action | Remote |
+| --- | --- |
+| Reach the top row | Hold **OK** while browsing, or press **Up** from the top row of posters through the filters to the tabs. |
+| Switch sections | Use **Left / Right** to highlight **Home**, **Browse**, **Search**, **Bookmarks** or **More**. Press **OK** to open. |
+| Return without switching | Press **Down** or **Back** from the tabs. |
+| Find a film or series | Choose **Search** and type with the TV keyboard. Use **Down** to select a result and press **OK**. |
+| Save a title | On the title page, press **Right** from **Play**, open **Library** and choose **Plan to watch**. **Bookmarks** opens the same Movy Library. |
+| Use a pointer | Select **Pointer** or press the remote's **Menu** button. Move with arrows and click with **OK**. **Back** returns to arrow navigation. |
+| Watch | On a title press **OK** for Play or move down to seasons and episodes. During playback press **OK** to play or pause and **Left / Right** to seek. |
+| Return | Press **Back** to close the player or go back a page. Back at the first page exits the app. |
 
 The remote controls work without a Febbox token. Treat any session token as a private credential.
 
@@ -42,5 +47,6 @@ Playback varies by title, provider, network and WebView version. An HTTP 403 mea
 
 - Nutflix TV uses [the classic feed](classic/update.json) and package `tv.nutflix.classic`.
 - Nutflix Movy uses [the Movy feed](movy/update.json) and package `tv.nutflix.movy`.
+- Movy 1.0.3 starts in Browse and replaces the floating controls with a fixed top row.
 - Movy 1.0.2 adds remote navigation, selection highlighting and an optional pointer to Browse.
 - Version 1.0.1 adds a gear to the TV Settings button and a Menu shortcut for Movy updates.
