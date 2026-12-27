@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "packageName": "tv.nutflix.movy",
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "sizeBytes": 115595,
-  "sha256": "d72f27bd3407ce0bf5cc6dc510bb1e8270a140b5919a01e26f48ccfcb4bd29e3",
-  "apkUrl": "https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/2f4e9fd3b4c3f43fd7063761fe84afdd10071407/movy/Nutflix-Movy.apk"
+  "sha256": "d6d57b04ac31c60d3a80b84ec424072cfd728ec89a001da7ef48628f8aa63d03",
+  "apkUrl": "https://raw.githubusercontent.com/maksimshchetininhr-png/nutflix-2/7a622b873a48ca76f527d133d2544edb1f78a2dd/movy/Nutflix-Movy.apk"
 }
