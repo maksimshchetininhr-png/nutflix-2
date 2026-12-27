@@ -47,6 +47,7 @@ Playback varies by title, provider, network and WebView version. An HTTP 403 mea
 
 - Nutflix TV uses [the classic feed](classic/update.json) and package `tv.nutflix.classic`.
 - Nutflix Movy uses [the Movy feed](movy/update.json) and package `tv.nutflix.movy`.
+- Movy 1.0.4 removes “Skip to content” from the TV app so it cannot cover Search or take keyboard focus.
 - Movy 1.0.3 starts in Browse and replaces the floating controls with a fixed top row.
 - Movy 1.0.2 adds remote navigation, selection highlighting and an optional pointer to Browse.
 - Version 1.0.1 adds a gear to the TV Settings button and a Menu shortcut for Movy updates.
