@@ -37,10 +37,14 @@ Version 1.0.3 opens directly in **Browse**. The tabs have their own row above th
 | Switch sections | Use **Left / Right** to highlight **Home**, **Browse**, **Search**, **Bookmarks** or **More**. Press **OK** to open. |
 | Return without switching | Press **Down** or **Back** from the tabs. |
 | Find a film or series | Choose **Search**, spell the title with the arrows and **OK**, then choose **Search**. The first result is selected when it loads. Choose **TV keyboard** to use the Android keyboard instead. |
-| Save a title | On the title page, press **Right** from **Play**, open **Library** and choose **Plan to watch**. **Bookmarks** opens the same Movy Library. |
+| Save a title | On the title page, move **Right** from **Play** until you reach **Library**, open it and choose **Plan to watch**. **Bookmarks** opens the same Movy Library. |
 | Use a pointer | Select **Pointer** or press the remote's **Menu** button. Move with arrows and click with **OK**. **Back** returns to arrow navigation. |
 | Watch | On a title press **OK** for Play or move down to seasons and episodes. During playback press **OK** to play or pause and **Left / Right** to seek. Press **Up** for subtitles or **Down** for the player controls. |
+| Download a video in 1.0.7 | During playback, press **Down**, then **Up** to highlight the top-right **Download** button. Press **OK**. You can also select **Download** beside **Play** on the title page when available. |
+| Choose a file on the TV | Press **Up / Down** to choose a file or folder and **OK** to open it. Check the episode and filename, then confirm **Download** to save it in **Downloads / Nutflix**. **Back** returns to the previous page or player. |
 | Return | Press **Back** to close the player or go back a page. Back at the first page exits the app. |
+
+Download only files you have permission to save. File availability depends on the provider. If the file list fails to open, press **OK** to retry or **Menu** to open the link in a browser on the TV. Check the TV’s file manager to confirm the download finished.
 
 The remote controls work without a Febbox token. Treat any session token as a private credential.
 
@@ -52,6 +56,7 @@ Playback varies by title, provider, network and WebView version. An HTTP 403 mea
 - Nutflix Movy uses [the Movy feed](movy/update.json) and package `tv.nutflix.movy`.
 - Nutflix Beam uses [the Beam feed](beam/update.json) and package `tv.nutflix.beam`.
 - Beam 1.0.1 opens the player menus from the remote. During playback press **Up** for subtitles or **Down** for quality and controls.
+- Movy 1.0.7 lets you open file choices on the TV with the player’s Download button or the pointer.
 - Movy 1.0.6 closes a playing video with a single **Back** instead of shrinking it into the corner.
 - Movy 1.0.5 adds an on-screen search keyboard, selects the first result and opens subtitles and player controls from the remote.
 - Movy 1.0.4 removes “Skip to content” from the TV app so it cannot cover Search or take keyboard focus.
